@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="testScripts.Login.testLogin">
+        <methods>
+          <include name="closeApp"/>
+          <include name="InitTestMethod"/>
+          <include name="testLogin__createEUGDPRWGForDashboard"/>
+          <include name="testLogin__validate_login_screen"/>
+          <include name="teardown"/>
+          <include name="testLogin__validate_test_mandatory_fields_for_reset"/>
+          <include name="testLogin__validate_reset_password_functionality"/>
+          <include name="init"/>
+          <include name="testLogin__validate_TPPro_HomePage"/>
+          <include name="testLogin__validate_Forgot_Password" invocation-numbers="0"/>
+          <include name="setDriver"/>
+          <include name="LogResult"/>
+          <include name="testLogin__createWGForDashboard"/>
+        </methods>
+      </class> <!-- testScripts.Login.testLogin -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

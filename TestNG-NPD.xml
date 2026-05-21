@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TP Pro RM Automation Flow">
+    <test name="TP Pro">
+        <classes>
+            <class name="testScripts.Login.testLogin"/>
+            <class name="testScripts.Logout.testLogout"/>
+			<class name="testScripts.tpproRoadmap.testUserProvisioning"/>
+            <class name="testScripts.tpproRoadmap.testWTTCreateTask"/>
+            <class name="testScripts.tpproRoadmap.testKBCustomerPortalWTT"/>
+            <class name="testScripts.tpproRoadmap.testCustomerPortalWTTRoundRobin"/>
+            <class name="testScripts.tpproRoadmap.testFormLayout"/>           
+            <class name="testScripts.tpproRoadmap.testOnHoldStatus"/>
+            <class name="testScripts.tpproRoadmap.testShiftWiseTicketVolume"/>
+            <class name="testScripts.tpproRoadmap.testCustomEmail"/>
+            <class name="testScripts.tpproRoadmap.testColumnHierarchyInDE"/>
+            <class name="testScripts.tpproRoadmap.testParentChildRelation"/>
+            <class name="testScripts.tpproRoadmap.testTimeTracking"/>
+            <class name="testScripts.tpproRoadmap.testQuickEdit"/>
+			<class name="testScripts.tpproRoadmap.testWTTAccount"/>
+			<class name="testScripts.tpproRoadmap.testWTTMyTask"/>
+			<class name="testScripts.tpproRoadmap.testWTTAdmin"/>
+			<class name="testScripts.tpproRoadmap.testUserStatus"/>
+            <class name="testScripts.tpproRoadmap.testManageEscalation"/>
+        </classes>
+    </test> <!-- Test -->
+</suite> <!-- Suite -->
+        <!--    mvn clean test -D"testngxmlfile"=SmokeTestNG.xml -D"groups"=logintest,RejectException-->

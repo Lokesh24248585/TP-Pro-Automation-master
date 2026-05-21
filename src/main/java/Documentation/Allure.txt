@@ -1,0 +1,6 @@
+1) Install Allure
+2) Set environment variable
+3) Navigate to test-results directory (where json available)
+4) Run the command "allure serve ."  to see the report
+5) Refer https://docs.qameta.io/allure/ for more details
+

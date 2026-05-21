@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TP Pro RM Automation Flow">
+    <test name="TP Pro">
+        <classes>
+
+            <class name="testScripts.Administration.testAdministration"/>
+            <class name="testScripts.Administration.testManageKnowledgeArticle"/>
+            <class name="testScripts.Administration.testReportScheduling"/>
+            <class name="testScripts.Administration.testApprovalFlowManual"/>
+            <class name="testScripts.Administration.testAutomationApprovalFlow"/>
+            <class name="testScripts.Administration.testAutoAllocationBasic"/>
+            <class name="testScripts.Administration.testAutoAllocationRR"/>
+            <class name="testScripts.Administration.testSubTaskRRAutoAllocation"/>
+
+        </classes>
+    </test> <!-- Test -->
+</suite> <!-- Suite -->
+        <!--    mvn clean test -D"testngxmlfile"=SmokeTestNG.xml -D"groups"=logintest,RejectException-->

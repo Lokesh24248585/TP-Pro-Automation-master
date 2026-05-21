@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TP Pro RM Automation Flow">
+    <test name="TP Pro">
+
+        <!-- This section filters out the 34 Regression tests -->
+        <groups>
+            <run>
+                <include name="Sanity"/>
+            </run>
+        </groups>
+
+        <classes>
+            <!-- Core Prerequisites (Keep these commented if they are handled inside testAllocationGrid) -->
+            <!-- <class name="testScripts.Login.testLogin"/> -->
+
+            <!-- Report Section -->
+           <!-- <class name="testScripts.Reports.testAllocationGrid"/>
+           <class name="testScripts.Reports.testDueDate"/>
+           <class name="testScripts.Reports.testCaseDistribution"/>
+           <class name="testScripts.Reports.testTotalCases"/>
+           <class name="testScripts.Reports.testProductivity"/>
+            <class name="testScripts.Reports.testDataExtraction"/>
+             <class name="testScripts.Reports.testReconcillation"/>
+             <class name="testScripts.Reports.SLAReports.testSLAReport"/>
+             <class name="testScripts.Reports.SLAReports.testTimeSpentReport"/>
+              <class name="testScripts.Reports.LoginAuditTrail.testLastLoginReport"/>
+               <class name="testScripts.Reports.LoginAuditTrail.testMaxUserCount"/>
+                <class name="testScripts.Reports.LoginAuditTrail.testAuditTrailLoginAnalysis"/>
+           -->
+
+            <class name="testScripts.Reports.testDueDate"/>
+
+
+
+        </classes>
+    </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,29 @@
+NXG_Automation Components
+-------------------------
+
+	Action Manager	-  Selenium, Playwright , Encapsulates technical details, provides
+			   user friendly keyword / functions
+
+	Result Manager	-  Allows user to configure various report format - Extent available
+
+	Data Provider	-  Allows user to use various data input format -   CSV format support is included
+
+	Constants	-  Global constants for better code management and readability		
+
+	Test Manager 	-  Initializes and manages the test execution
+
+NXG_Test
+---------
+
+	Page Objects	- Selenium, Playwright  Each tool will have its own page objects
+
+	Test Components - Layer to create business specific functions using Page object & Action Manager
+
+	Test Data	- Will contains test data files that will be used by test scripts
+
+	Test Scripts 	- Actual test scripts that should extend either selenium or playwright class
+
+	Test.Properties - Allows user to configure various global properties like result directory, browser 
+			  Screen shot requirement etc
+
+

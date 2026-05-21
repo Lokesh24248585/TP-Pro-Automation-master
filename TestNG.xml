@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TP Pro RM Automation Flow">
+    <test name="TP Pro">
+        <classes>
+            <class name="testScripts.Login.testLogin"/>
+           <!--  <class name="testScripts.Logout.testLogout"/>
+             <class name="testScripts.MyTask.testCreateNewTask"/>
+             <class name="testScripts.MyTask.testManagePortlet"/>
+             <class name="testScripts.MyTask.testDashboard"/>
+             <class name="testScripts.MyTask.testTaskSummaryScreen"/>
+             <class name="testScripts.MyTask.testFindTaskGrid"/>
+             <class name="testScripts.MyTask.testCreateMultipleTasks"/>
+             <class name="testScripts.MyTask.testFindTasks"/>
+             <class name="testScripts.MyTask.testAddContact"/>
+             <class name="testScripts.MyTask.testDataImport"/>
+             <class name="testScripts.MyTask.testMyProfile"/>
+             <class name="testScripts.MyTask.testDataImportTaskCreation"/>
+             <class name="testScripts.MyTask.testAdminAutoAllocation"/>
+             <class name="testScripts.MyTask.TaskSummaryActions.testFeedbackSurvey"/>
+             <class name="testScripts.MyTask.TaskSummaryActions.testLinkTask"/>
+             <class name="testScripts.MyTask.TaskSummaryActions.testAttachFile"/>
+             <class name="testScripts.MyTask.TaskSummaryActions.testEditTask"/>
+             <class name="testScripts.MyTask.TaskSummaryActions.testReassignTaskWithinWorkGroup"/>
+             <class name="testScripts.MyTask.TaskSummaryActions.testCommentsSection"/>
+             <class name="testScripts.MyTask.TaskSummaryActions.testAuditTrailSection"/>
+             <class name="testScripts.MyTask.TaskSummaryActions.testReassignTaskToNewWorkGroup"/>
+             <class name="testScripts.MyTask.TaskSummaryActions.testDeleteTask"/>-->
+        </classes>
+    </test> <!-- Test -->
+</suite> <!-- Suite -->
+        <!--    mvn clean test -D"testngxmlfile"=SmokeTestNG.xml -D"groups"=logintest,RejectException-->

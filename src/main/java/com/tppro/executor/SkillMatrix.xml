@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" name="Test Run by NXG">
+  <test thread-count="2" name="Command line test">
+    <classes>
+      <class name="testScripts.Login.testLogin"/>
+      <class name="testScripts.testMainCategory"/>
+    </classes>
+  </test> <!-- Command line test -->
+</suite> <!-- Test Run by NXG -->
+            
